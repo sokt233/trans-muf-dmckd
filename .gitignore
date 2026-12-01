@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data klinis (jangan di-push)
+data/
+dataset/
+*.xlsx
+*.xls
+*.csv
+
+# Bobot model
+*.pth
+*.pt
+*.ckpt
+checkpoints/
+weights/
+
+# Output eksperimen
+outputs/
+results/
+runs/
+logs/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
